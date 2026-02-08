@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haseen Official | ALIF</title>
+    <link rel="stylesheet" href="css/fusion.css">
+</head>
+<body>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<nav class="navbar custom-navbar">
+  <div class="container-fluid d-flex align-items-center flex-wrap">
+
+    <a class="navbar-brand" href="#">
+        <img style="padding-left: 0px;" src="img/logo1.jpg" width="250px" height="100px">
+    </a>
+    
+  <div class="mx-lg-auto w-100 w-lg-50 position-relative mt-2 mt-lg-0">
+
+  <input
+    class="form-control"
+    type="search"
+    placeholder="Search products"
+    id="searchInput"
+    autocomplete="off"
+  />
+  <p id="searchHint" class="text-muted small mt-1">
+  Showing search result ↓
+</p>
+
+
+  <ul id="suggestionBox"
+      class="list-group position-absolute w-100 shadow"
+      style="top:100%; display:none; z-index:1050;">
+  </ul>
+</div>
+
+  
+<div class="d-flex align-items-center ms-auto gap-2 mt-2 mt-lg-0">
+
+  <!-- Deliver To -->
+  <div class="dropdown">
+    <button id="displayBtn"
+        class="btn btn-light btn-sm border text-danger"
+        data-bs-toggle="dropdown">
+  Deliver To | PKR
+</button>
+
+
+    <div class="dropdown-menu p-3 dropdown-menu-end">
+
+  <label class="small text-danger mb-1">Deliver To</label>
+  <select id="countrySelect" class="form-select form-select-sm mb-2">
+    <option value="PK">Pakistan</option>
+    <option value="AE">UAE</option>
+    <option value="US">USA</option>
+  </select>
+
+  <label class="small text-danger mb-1">Currency</label>
+  <select id="currencySelect" class="form-select form-select-sm">
+    <option value="PKR">PKR</option>
+    <option value="AED">AED</option>
+    <option value="USD">USD</option>
+  </select>
+
+</div>
+
+
+  <!-- Cart -->
+  <a href="cart.html" class="btn position-relative text-decoration-none">
+    🛒
+    <span id="cartCount"
+          class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    </span>
+  </a>
+
+  <!-- Three dots (mobile only) -->
+  <div class="dropdown d-lg-none">
+    <button class="btn btn-light border px-2"
+            data-bs-toggle="dropdown">
+      ⋮
+    </button>
+
+    <ul class="dropdown-menu dropdown-menu-end">
+      <li><a class="dropdown-item" href="alif.html">All</a></li>
+      <li><a class="dropdown-item" href="Festive.html">New Arrivals</a></li>
+      <li><a class="dropdown-item" href="women.html">Women</a></li>
+      <li><a class="dropdown-item" href="men.html">Men</a></li>
+      <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+      <li><a class="dropdown-item" href="haseens.html">Brands</a></li>
+      <li><a class="dropdown-item" href="wishlist.html">Wishlist</a></li>
+      <li><a class="dropdown-item" href="become.html">Become a seller</a></li>
+      <li><a class="dropdown-item" href="Blog.html">Blogs</a></li>
+      <li><a class="dropdown-item" href="help.html">Help Center</a></li>
+     <button> <li><a class="dropdown-item" href="sign.html">Sign In / Register</a></li></button>
+    </ul>
+  </div>
+
+</div>
+
+
+  </div>
+    </nav>
+
+<div class="container-fluid">
+  <div class="row main-row">
+
+
+    <div class="col-md-3 col-lg-2 bg-light p-3 left-sidebar">
+
+      <h2 style="text-align: left;color:  rgb(122, 76, 5)" class="text-align mb-3">CATEGORIES</h2>
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger fw-semibold" href="alif.html">All</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="Festive.html">New Arrivals</h5></a>
+        </li>
+        <li class="nav-item">
+         <h5> <a class="nav-link text-danger" href="women.html">Women</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="men.html">Men</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="kids.html">Kids</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="haseens.html">Brands</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="wishlist.html">Wishlist</h5></a>
+        </li>
+         <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="become.html">Become a seller</h5></a>
+        </li>
+         <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="Blog.html">Blogs</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="help.html">Help Center</h5></a>
+        </li>
+        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#loginModal">
+  Sign In / Register
+</button>
+
+
+
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3 rounded-4">
+
+      <!-- Header -->
+      <div class="modal-header border-0">
+        <h5 class="modal-title text-danger">Sign up or log in</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      
+      <div class="modal-body">
+
+       
+        <div id="phoneLogin">
+          <label class="form-label text-danger">Phone Number</label>
+          <div class="input-group mb-3">
+            <span class="input-group-text">PK</span>
+            <input type="text" class="form-control" placeholder="03XXXXXXXXX">
+          </div>
+
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" checked>
+            <label class="form-check-label text-danger">
+              Conform mobile number
+            </label>
+          </div>
+
+          <button class="btn btn-danger w-100 mb-2">
+            Request OTP
+          </button>
+
+          <button class="btn btn-outline-danger w-100"
+            onclick="showEmailLogin()">
+            Continue with Email
+          </button>
+        </div>
+
+        
+        <div id="emailLogin" style="display:none;">
+          <label class="form-label text-danger">Email Address</label>
+          <input type="email" class="form-control mb-3"
+                 placeholder="example@email.com">
+
+          <button class="btn btn-danger w-100 mb-2">
+            Continue
+          </button>
+
+          <button class="btn btn-outline-danger w-100"
+            onclick="showPhoneLogin()">
+            Use Phone Instead
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Footer -->
+      <div class="modal-footer border-0 text-center">
+        <small class="text-danger">
+          By signing in, I confirm that I have reviewed the
+          <a href="#">Privacy Policy</a> & <a href="#">Terms of Service</a>
+        </small>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+       
+
+      </ul>
+    </div>
+
+<div class="col-md-9 col-lg-10 p-0 right-content">
+
+
+
+<div class="container my-4">
+
+  <!-- Heading -->
+  <h4 class="mb-3" style="text-align:left; color: rgb(122, 76, 5)">
+  Haseens Official
+  </h4>
+
+  <!-- ROW missing thi -->
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/1.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p1"
+        data-name="Utopia – Printed"
+        data-price="6223"
+        data-img="festive img/1.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Utopia – Printed</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 2 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/2.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p2"
+        data-name="Zarosh – Jewel"
+        data-price="6223"
+        data-img="festive img/2.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Zarosh – Jewel</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 3 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/3.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p3"
+        data-name="Chand Bibi – Pearl Leaves"
+        data-price="1223"
+        data-img="festive img/3.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 1,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 3,899</small>
+      <p class="small mb-1 product-name">Chand Bibi – Pearl Leaves</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 4 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/4.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p4"
+        data-name="Kiara – Velvet Set"
+        data-price="6223"
+        data-img="festive img/4.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Kiara – Velvet Set</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 5 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/5.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p5"
+        data-name="Mohangi"
+        data-price="5223"
+        data-img="festive img/5.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 5,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Mohangi</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 6 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/6.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p6"
+        data-name="Momin Online – Rusha"
+        data-price="9223"
+        data-img="festive img/6.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 9,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 13,899</small>
+      <p class="small mb-1 product-name">Momin Online – Rusha</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 7 -->
+<div class="col-6 col-md-3"> 
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/7.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p7"
+        data-name="Nayaab – Clairee"
+        data-price="6223"
+        data-img="festive img/7.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 11,899</small>
+      <p class="small mb-1 product-name">Nayaab – Clairee</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 8 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/8.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p8"
+        data-name="Nayaab – Urban Purple"
+        data-price="6223"
+        data-img="festive img/8.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Nayaab – Urban Purple</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- CARD 9 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/9.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p9"
+        data-name="Ray Online Store – Black Cutdana"
+        data-price="13223"
+        data-img="festive img/9.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 13,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 16,899</small>
+      <p class="small mb-1 product-name">Ray Online Store – Black Cutdana</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 10 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/10.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p10"
+        data-name="Urge"
+        data-price="6223"
+        data-img="festive img/10.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Urge</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 11 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/11.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p11"
+        data-name="Wasil – Dove"
+        data-price="6223"
+        data-img="festive img/11.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Wasil – Dove</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 12 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/12.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p12"
+        data-name="Nayaab – Beige Blossom"
+        data-price="9223"
+        data-img="festive img/12.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 9,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 12,899</small>
+      <p class="small mb-1 product-name">Nayaab – Beige Blossom</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 13 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/13.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p13"
+        data-name="Sahibas by Mirza – Naira Black"
+        data-price="10223"
+        data-img="festive img/13.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 10,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 13,899</small>
+      <p class="small mb-1 product-name">Sahibas by Mirza – Naira Black</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 14 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/14.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p14"
+        data-name="AREEJ – Aster Set 2pc"
+        data-price="15223"
+        data-img="festive img/14.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 15,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 18,899</small>
+      <p class="small mb-1 product-name">AREEJ – Aster Set 2pc</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 15 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/15.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p15"
+        data-name="Chand Bibi – Trendy Alloy Necklace"
+        data-price="6223"
+        data-img="festive img/15.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Chand Bibi – Trendy Alloy Necklace</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 16 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/16.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p16"
+        data-name="Nayaab – Beige Blossom"
+        data-price="8223"
+        data-img="festive img/16.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 8,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 11,899</small>
+      <p class="small mb-1 product-name">Nayaab – Beige Blossom</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 17 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/17.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p17"
+        data-name="Zarah & Sarah – Midnight Bloom"
+        data-price="20223"
+        data-img="festive img/17.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 20,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 28,899</small>
+      <p class="small mb-1 product-name">Zarah & Sarah – Midnight Bloom</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 18 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/18.jpg" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p18"
+        data-name="Chaudhary Arts – Roohi 2pc Cotton"
+        data-price="9223"
+        data-img="festive img/18.jpg">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 9,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 11,899</small>
+      <p class="small mb-1 product-name">Chaudhary Arts – Roohi 2pc Cotton</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 19 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/19.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p19"
+        data-name="Sheesh Mehal – Golden Luxe Bangle"
+        data-price="6223"
+        data-img="festive img/19.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Sheesh Mehal – Golden Luxe Bangle</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 20 -->
+<div class="col-6 col-md-3">
+  <div class="card product-card border-0">
+    <div class="product-img position-relative">
+      <img src="festive img/20.webp" class="card-img-top rounded-4">
+      <span class="discount1">-30%</span>
+      <button class="wishlist-btn">♡</button>
+      <button class="add-cart-btn"
+        data-id="p20"
+        data-name="Yasmine Luxe – Zahra Oxidized"
+        data-price="6223"
+        data-img="festive img/20.webp">
+        Add to Cart
+      </button>
+    </div>
+    <div class="card-body px-0">
+      <h6>PKR 6,223</h6>
+      <small class="text-muted text-decoration-line-through">PKR 8,899</small>
+      <p class="small mb-1 product-name">Yasmine Luxe – Zahra Oxidized</p>
+      <span class="badge bg-info text-dark">Express</span>
+    </div>
+  </div>
+</div>
+
+
+
+  </div>
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    
+    
+     <script src="js/haseen.js"></script>
+  
+</body>
+</html>

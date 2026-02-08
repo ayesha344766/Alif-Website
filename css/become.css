@@ -1,0 +1,96 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ALIF brand color */
+.text-danger {
+  color: #7a4c05 !important;
+}
+
+.btn-secondary {
+  background: #e5e5e5;
+  border: none;
+  color: #555;
+}
+
+.btn-secondary:disabled {
+  opacity: 1;
+}
+
+/* Card look */
+.card {
+  border-radius: 18px;
+}
+
+.custom-navbar {
+  background-color: rgb(255, 217, 168);
+  height: 120px;
+}
+.support-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 10px 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  font-size: 13px;
+  z-index: 999;
+}
+
+.support-box a {
+  text-decoration: none;
+  color: #25D366;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.support-number {
+  font-size: 11px;
+  color: #777;
+  margin-left: 24px;
+}
+/* =========================
+   MOBILE RESPONSIVE FIX
+   ========================= */
+
+@media (max-width: 991px) {
+
+  /* NAVBAR */
+  .custom-navbar {
+    height: auto;          /* fixed height remove */
+    padding: 10px 15px;
+  }
+
+  /* SUPPORT BOX */
+  .support-box {
+    bottom: 15px;
+    right: 15px;
+    padding: 8px 12px;
+    font-size: 12px;
+    border-radius: 12px;
+  }
+
+  .support-box a {
+    font-size: 12px;
+  }
+
+  .support-number {
+    font-size: 10px;
+    margin-left: 22px;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 576px) {
+
+  .support-box {
+    width: auto;
+    max-width: 90%;
+  }
+
+  .support-box a {
+    gap: 6px;
+  }
+}

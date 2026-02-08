@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+/* =========================
+   LOGIN / SIGNUP MODAL
+   ========================= */
+
+#loginModal .modal-content {
+  border-radius: 22px;
+  border: none;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+  background: #fff;
+}
+
+/* Header */
+#loginModal .modal-title {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+#loginModal .btn-close {
+  box-shadow: none;
+}
+
+/* Labels */
+#loginModal .form-label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Inputs */
+#loginModal .form-control {
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+}
+
+#loginModal .form-control:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.15rem rgba(220, 53, 69, 0.25);
+}
+
+/* Input group */
+#loginModal .input-group-text {
+  border-radius: 12px 0 0 12px;
+  background: #f8f8f8;
+  font-size: 14px;
+  border: 1px solid #ddd;
+}
+
+/* Checkbox */
+#loginModal .form-check-input {
+  border-radius: 4px;
+  border-color: #dc3545;
+}
+
+#loginModal .form-check-input:checked {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+/* Buttons */
+#loginModal .btn-danger {
+  border-radius: 14px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#loginModal .btn-outline-danger {
+  border-radius: 14px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* Footer text */
+#loginModal .modal-footer small {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+#loginModal .modal-footer a {
+  color: #dc3545;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#loginModal .modal-footer a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   MOBILE IMPROVEMENTS
+   ========================= */
+@media (max-width: 576px) {
+  #loginModal .modal-dialog {
+    margin: 10px;
+  }
+
+  #loginModal .modal-title {
+    font-size: 16px;
+  }
+}
+
+
+</style>
+<body>
+    <div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3 rounded-4">
+
+      <!-- Header -->
+      <div class="modal-header border-0">
+        <h5 class="modal-title text-danger">Sign up or log in</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      
+      <div class="modal-body">
+
+       
+        <div id="phoneLogin">
+          <label class="form-label text-danger">Phone Number</label>
+          <div class="input-group mb-3">
+            <span class="input-group-text">PK</span>
+            <input type="text" class="form-control" placeholder="03XXXXXXXXX">
+          </div>
+
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" checked>
+            <label class="form-check-label text-danger">
+              Conform mobile number
+            </label>
+          </div>
+
+          <button class="btn btn-danger w-100 mb-2">
+            Request OTP
+          </button>
+
+          <button class="btn btn-outline-danger w-100"
+            onclick="showEmailLogin()">
+            Continue with Email
+          </button>
+        </div>
+
+        
+        <div id="emailLogin" style="display:none;">
+          <label class="form-label text-danger">Email Address</label>
+          <input type="email" class="form-control mb-3"
+                 placeholder="example@email.com">
+
+          <button class="btn btn-danger w-100 mb-2">
+            Continue
+          </button>
+
+          <button class="btn btn-outline-danger w-100"
+            onclick="showPhoneLogin()">
+            Use Phone Instead
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Footer -->
+      <div class="modal-footer border-0 text-center">
+        <small class="text-danger">
+          By signing in, I confirm that I have reviewed the
+          <a href="#">Privacy Policy</a> & <a href="#">Terms of Service</a>
+        </small>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<script>
+
+
+  function showEmailLogin() {
+    document.getElementById("phoneLogin").style.display = "none";
+    document.getElementById("emailLogin").style.display = "block";
+  }
+
+  function showPhoneLogin() {
+    document.getElementById("emailLogin").style.display = "none";
+    document.getElementById("phoneLogin").style.display = "block";
+  }
+
+
+
+
+
+</script>
+</body>
+</html>

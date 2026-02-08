@@ -1,0 +1,24 @@
+.custom-navbar {
+  background-color: rgb(255, 217, 168);
+  height: 120px;
+}
+/* Navbar base */
+.custom-navbar {
+  background-color: rgb(255, 217, 168);
+  height: 120px;              /* desktop */
+  display: flex;
+  align-items: center;
+}
+
+/* Mobile navbar fix */
+@media (max-width: 991px) {
+  .custom-navbar {
+    height: auto;             /* allow content to wrap */
+    padding: 10px 0;          /* breathing space */
+  }
+}
+@media (max-width: 576px) {
+  .navbar-brand img {
+    max-height: 50px;
+  }
+}

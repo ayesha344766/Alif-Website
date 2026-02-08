@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+/* Header */
+.custom-navbar {
+  border-bottom: 1px solid #e6e6e6;
+  padding: 12px 40px;
+  background-color: rgb(255, 217, 168);
+  height: 140px;
+}
+
+.logo {
+  width: 160px;
+}
+
+/* About */
+.about-wrapper {
+  padding: 80px 60px;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about-container h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.intro {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 50px;
+  max-width: 700px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.about-grid h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.about-grid p,
+.about-grid li {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.7;
+}
+
+.about-grid ul {
+  padding-left: 18px;
+}
+.back-btn {
+  margin: 25px 0;
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: #333;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   MOBILE RESPONSIVE – ABOUT
+   ========================= */
+
+@media (max-width: 991px) {
+
+  /* NAVBAR */
+  .custom-navbar {
+    padding: 10px 15px;
+    height: auto;   /* IMPORTANT FIX */
+  }
+
+  .logo {
+    width: 130px;
+  }
+
+  /* ABOUT SECTION */
+  .about-wrapper {
+    padding: 50px 20px;
+  }
+
+  .about-container h1 {
+    font-size: 28px;
+  }
+
+  .intro {
+    font-size: 14px;
+    margin-bottom: 35px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-grid h3 {
+    font-size: 18px;
+  }
+
+  .about-grid p,
+  .about-grid li {
+    font-size: 13px;
+  }
+
+  .back-btn {
+    font-size: 13px;
+    margin: 20px 0;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 576px) {
+
+  .about-container h1 {
+    font-size: 24px;
+  }
+
+  .intro {
+    font-size: 13px;
+  }
+}

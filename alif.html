@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIF WEBSITE</title>
+   
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <nav class="navbar custom-navbar">
+  <div class="container-fluid d-flex align-items-center flex-wrap">
+
+    <a class="navbar-brand" href="#">
+        <img style="padding-left: 0px;" src="img/logo1.jpg" width="250px" height="100px">
+    </a>
+    
+  <div class="mx-lg-auto w-100 w-lg-50 position-relative mt-2 mt-lg-0">
+
+  <input
+    class="form-control"
+    type="search"
+    placeholder="Search products"
+    id="searchInput"
+    autocomplete="off"
+  />
+  <p id="searchHint" class="text-muted small mt-1">
+  Showing search result ↓
+</p>
+
+
+  <ul id="suggestionBox"
+      class="list-group position-absolute w-100 shadow"
+      style="top:100%; display:none; z-index:1050;">
+  </ul>
+</div>
+
+  
+<div class="d-flex align-items-center ms-auto gap-2 mt-2 mt-lg-0">
+
+  <!-- Deliver To -->
+  <div class="dropdown">
+    <button id="displayBtn"
+        class="btn btn-light btn-sm border text-danger"
+        data-bs-toggle="dropdown">
+  Deliver To | PKR
+</button>
+
+
+    <div class="dropdown-menu p-3 dropdown-menu-end">
+
+  <label class="small text-danger mb-1">Deliver To</label>
+  <select id="countrySelect" class="form-select form-select-sm mb-2">
+    <option value="PK">Pakistan</option>
+    <option value="AE">UAE</option>
+    <option value="US">USA</option>
+  </select>
+
+  <label class="small text-danger mb-1">Currency</label>
+  <select id="currencySelect" class="form-select form-select-sm">
+    <option value="PKR">PKR</option>
+    <option value="AED">AED</option>
+    <option value="USD">USD</option>
+  </select>
+
+</div>
+  <!-- Cart -->
+  <a href="cart.html" class="btn position-relative text-decoration-none">
+    🛒
+    <span id="cartCount"
+          class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    </span>
+  </a>
+
+  <!-- Three dots (mobile only) -->
+  <div class="dropdown d-lg-none">
+    <button class="btn btn-light border px-2"
+            data-bs-toggle="dropdown">
+      ⋮
+    </button>
+
+    <ul class="dropdown-menu dropdown-menu-end">
+      <li><a class="dropdown-item" href="alif.html">All</a></li>
+      <li><a class="dropdown-item" href="Festive.html">New Arrivals</a></li>
+      <li><a class="dropdown-item" href="women.html">Women</a></li>
+      <li><a class="dropdown-item" href="men.html">Men</a></li>
+      <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+      <li><a class="dropdown-item" href="haseens.html">Brands</a></li>
+      <li><a class="dropdown-item" href="wishlist.html">Wishlist</a></li>
+      <li><a class="dropdown-item" href="become.html">Become a seller</a></li>
+      <li><a class="dropdown-item" href="Blog.html">Blogs</a></li>
+      <li><a class="dropdown-item" href="help.html">Help Center</a></li>
+     <button> <li><a class="dropdown-item" href="sign.html">Sign In / Register</a></li></button>
+    </ul>
+  </div>
+
+</div>
+
+
+  </div>
+    </nav>
+
+<div class="container-fluid">
+  <div class="row main-row">
+
+
+    <div class="col-md-3 col-lg-2 bg-light p-3 left-sidebar">
+
+      <h2 style="text-align: left;color:  rgb(122, 76, 5)" class="text-align mb-3">CATEGORIES</h2>
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger fw-semibold" href="alif.html">All</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="Festive.html">New Arrivals</h5></a>
+        </li>
+        <li class="nav-item">
+         <h5> <a class="nav-link text-danger" href="women.html">Women</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="men.html">Men</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="kids.html">Kids</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="haseens.html">Brands</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="wishlist.html">Wishlist</h5></a>
+        </li>
+         <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="become.html">Become a seller</h5></a>
+        </li>
+         <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="Blog.html">Blogs</h5></a>
+        </li>
+        <li class="nav-item">
+          <h5><a class="nav-link text-danger" href="help.html">Help Center</h5></a>
+        </li>
+        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#loginModal">
+  Sign In / Register
+</button>
+
+
+
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3 rounded-4">
+
+      <!-- Header -->
+      <div class="modal-header border-0">
+        <h5 class="modal-title text-danger">Sign up or log in</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      
+      <div class="modal-body">
+
+       
+        <div id="phoneLogin">
+          <label class="form-label text-danger">Phone Number</label>
+          <div class="input-group mb-3">
+            <span class="input-group-text">PK</span>
+            <input type="text" class="form-control" placeholder="03XXXXXXXXX">
+          </div>
+
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" checked>
+            <label class="form-check-label text-danger">
+              Conform mobile number
+            </label>
+          </div>
+
+          <button class="btn btn-danger w-100 mb-2">
+            Request OTP
+          </button>
+
+          <button class="btn btn-outline-danger w-100"
+            onclick="showEmailLogin()">
+            Continue with Email
+          </button>
+        </div>
+
+        
+        <div id="emailLogin" style="display:none;">
+          <label class="form-label text-danger">Email Address</label>
+          <input type="email" class="form-control mb-3"
+                 placeholder="example@email.com">
+
+          <button class="btn btn-danger w-100 mb-2">
+            Continue
+          </button>
+
+          <button class="btn btn-outline-danger w-100"
+            onclick="showPhoneLogin()">
+            Use Phone Instead
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Footer -->
+      <div class="modal-footer border-0 text-center">
+        <small class="text-danger">
+          By signing in, I confirm that I have reviewed the
+          <a href="#">Privacy Policy</a> & <a href="#">Terms of Service</a>
+        </small>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+       
+
+      </ul>
+    </div>
+
+    <div class="col-md-9 col-lg-10 p-0 right-content">
+
+
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <img src="img/women.webp" class="d-block w-100" alt="Women">
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/men.webp" class="d-block w-100" alt="Men">
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/westren.webp" class="d-block w-100" alt="Western">
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/women daily.webp" class="d-block w-100" alt="Daily Wear">
+          </div>
+
+        </div>
+
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+
+      <section class="top-categories py-5">
+      <div class="container">
+        <h3 style="text-align: left;color:  rgb(122, 76, 5)" class="text-align mb-3">SHOP OUR STORE</h3>
+        <div class="row text-center g-4">
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="women.html" class="text-decoration-none text-danger">
+              <img src="img/women pic.avif" class="category-img" alt="">
+              <p>Women</p>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="men.html" class="text-decoration-none text-danger">
+              <img src="img/men pic.avif" class="category-img" alt="">
+              <p>Men</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="kids.html" class="text-decoration-none text-danger">
+              <img src="img/kids pic.avif" class="category-img" alt="">
+              <p>Kids</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="west.html" class="text-decoration-none text-danger">
+              <img src="img/west.avif" class="category-img" alt="">
+              <p>West</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="jewelry.html" class="text-decoration-none text-danger">
+              <img src="img/jewelry.avif" class="category-img" alt="">
+              <p>Jewelry </p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="Retail.html" class="text-decoration-none text-danger">
+              <img src="img/retail.avif" class="category-img" alt="">
+              <p>Retail</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="western.html" class="text-decoration-none text-danger">
+              <img src="img/men westren.avif" class="category-img" alt="">
+              <p>Western</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="modest.html" class="text-decoration-none text-danger">
+              <img src="img/modest wear.avif" class="category-img" alt="">
+              <p>Modest Wear</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="Festive.html" class="text-decoration-none text-danger">
+              <img src="img/festive wear.avif" class="category-img" alt="">
+              <p>Festive Wear</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="luxury.html" class="text-decoration-none text-danger">
+              <img src="img/luxury wear.avif" class="category-img" alt="">
+              <p>Luxury Wear</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="daily.html" class="text-decoration-none text-danger">
+              <img src="img/daily wear.avif" class="category-img" alt="">
+              <p>Daily Wear</p>
+            </div>
+          </a>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="category-item">
+              <a href="fusion.html" class="text-decoration-none text-danger">
+              <img src="img/fusion.avif" class="category-img" alt="">
+              <p>Fusion</p>
+            </div>
+          </a>
+          </div>
+
+        </div>
+
+
+<section class="brands py-5">
+  <div class="container">
+    <h3 style="color: rgb(122,76,5)" class="mb-4">MOST POPULAR BRANDS</h3>
+
+    <div class="row g-4">
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <a href="haseens.html" class="text-decoration-none text-dark">
+          <div class="brand-card text-center">
+            <img src="img/haseen.avif" class="brand-img">
+            <p class="mt-2">Haseens Official</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <a href="rang.html">
+          <div class="brand-card text-center">
+            <img src="img/rang e haya.avif" class="brand-img">
+            <p class="mt-2">Rang-e-Haya</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <a href="agha.html">
+          <div class="brand-card text-center">
+            <img src="img/Agha jaan.avif" class="brand-img">
+            <p class="mt-2">Agha Jaan</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <a href="afrozeh.html">
+          <div class="brand-card text-center">
+            <img src="img/Afrozeh.avif" class="brand-img">
+            <p class="mt-2">Afrozeh</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <a href="sahiba.html">
+          <div class="brand-card text-center">
+            <img src="img/laal clothing.avif" class="brand-img">
+            <p class="mt-2">Sahibas By Mirza</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <a href="preet.html">
+          <div class="brand-card text-center">
+            <img src="img/preetpret.avif" class="brand-img">
+            <p class="mt-2">PreetPret</p>
+          </div>
+        </a>
+      </div>
+
+
+
+      <section class="container my-5">
+  <h3 style="color: rgb(122,76,5)" class="mb-4">Trending Products</h3>
+
+ <div class="row g-4" id="productsGrid"></div>
+
+</section>
+
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+    </div>
+
+
+
+
+    </div>
+
+  </div>
+</div>
+
+   
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    
+    <script src="js/product.js"></script>
+     <script src="js/alif.js"></script>
+     
+  
+</body>
+</html>
